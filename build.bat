@@ -6,7 +6,7 @@ echo  사진 압축기 - onedir 빌드 (즉시 실행)
 echo ================================================
 echo.
 
-pip install pyinstaller pillow pillow-heif pyoxipng PyQt6 --quiet
+pip install -r requirements.txt pyinstaller --quiet
 
 rmdir /s /q build 2>nul
 rmdir /s /q dist 2>nul

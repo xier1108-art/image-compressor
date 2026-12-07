@@ -91,7 +91,7 @@ build.bat
 **요구사항**: Python 3.10 이상, PyInstaller
 
 ```bash
-pip install pyinstaller pillow pillow-heif pyoxipng PyQt6
+pip install -r requirements.txt pyinstaller
 ```
 
 ## 프로젝트 구조
